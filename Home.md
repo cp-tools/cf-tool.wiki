@@ -43,6 +43,6 @@ Place the compiled binary file in system `PATH`. Then you can run the tool from 
 
 ### How is this different from xalanq/cf-tool?
 Apart from a more polished UI and much better code structure, this tool has several major changes like
-- Removal of redundant commands (`pull` and `clone`, `parse` and `race`)
+- Unification of redundant commands (`pull` and `clone`, `parse` and `race`)
 - Inclusion of custom checkers (case insensitive checker, floating point difference validator, custom time limit)
 - Active maintainance of the project
