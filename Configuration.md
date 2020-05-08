@@ -1,7 +1,7 @@
 This wiki page sets down how you can configure the tool, for its optimal performance. All configurations are done through the command `cf config`.
 
 
-Three configuration files are created in folder `$XDG_CONFIG_HOME/cf/` on your computer. These files are:
+Three configuration files are created in folder `$XDG_CONFIG_HOME/cf/` (refer [FAQ section](https://github.com/infixint943/cf/wiki)) on your computer. These files are:
 
 * `sessions.json` - Stores your login details, along with the current sessions cookies.
 * `settings.json` - Your custom preferences of the functioning of the tool are saved here.
@@ -103,3 +103,9 @@ However, note that the actual template file will be left untouched as it were.
 
 *This configuration serves to configure the internal workings of the tool up to some extent. All configurations in this section are saved to the `settings.json` file.*
 
+The currently supported configurations that can be modified are:
+
+- **Configuring default template** - If default template is configured, `cf gen` will generate the default template that you have set, without giving a prompt to select the desired template. You can definitely override this settings and bring up the prompt menu by passing the flag `--all`. 
+- **Running gen after fetch** - If set to yes, the default template (configured in the previous option) will be auto generated for each problem fetched. Note that, the default template has to be configured for auto generation of template file to work.
+- **Set host domain** - Instead of fetching data from https://codeforces.com (the default option), you could configure the tool to fetch all data from an alternative domain (for example https://codeforc.es). Note that, this option is currently depreciated and may be removed in future releases.
+- **Set proxy** - As the name says, this tool allows you to configure proxy to be used by the tool. The proxy entered must satisfy format `protocol://host[:port]`. If not configured, the environment configured proxy will be used instead.
