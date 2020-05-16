@@ -11,9 +11,10 @@ Three configuration files are created in folder `$XDG_CONFIG_HOME/cf/` (refer [F
 
 *This is the most important step that has to be done, to fetch contests in groups and private gyms as well as to submit source files directly from the terminal.*
 
-Your configured credentials are stored in the sessions file, and the password is encrypted using `AES` encryption. However, do note that, your account is considered **compromised** if the `sessions.json` file is taken over by someone else, as the password can be easily decrypted. The encryption has only little benefits over storing the password as plain text. 
+Your configured credentials are stored in the sessions file, and the password is encrypted using `AES` encryption. However, do note that, your account is considered **compromised** if the `sessions.json` file is taken over by someone else, as the password can be easily decrypted. The encryption has only little benefits over storing the password as plain text.
 
 <!--Add login gif here-->
+![demo](https://github.com/infixint943/cf/raw/v1.1.0/assets/login.gif)
 
 Logging in is pretty simple! Selecting `Login to codeforces` from the menu that appears, you will be prompted to enter your login credentials. If login is successful, your session is saved with a expiration period of one month. Once session expires, the tool tries to automatically re-login using the saved login details.
 
@@ -24,6 +25,7 @@ Logging in is pretty simple! Selecting `Login to codeforces` from the menu that 
 This is because, the tool determines the compilation/execution commands to run the source file against the tests through the configured data in the template(s). Also, to submit the source file, the language id is necessary, which is also configured in the template(s) data.
 
 <!--Add template configuration gif here-->
+![demo](https://github.com/infixint943/cf/raw/v1.1.0/assets/addTmplt.gif)
 
 To add a template select 'Add new code template' from the selection list. You will have a series of prompts before you, which will guide you step by step in the addition of the new template.
 
